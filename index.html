@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Karina 🌻</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#fff6b7,#fdd835);
+font-family:Arial;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+animation:fade 2s;
+max-width:500px;
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(0.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+.sunflower{
+font-size:90px;
+animation:gira 4s infinite linear;
+}
+
+@keyframes gira{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+h1{
+color:#d4a000;
+font-size:48px;
+margin:10px 0;
+}
+
+p{
+font-size:20px;
+color:#444;
+line-height:1.6;
+animation:aparece 4s;
+}
+
+@keyframes aparece{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.cora{
+position:absolute;
+font-size:20px;
+animation:subir 6s linear infinite;
+opacity:0.7;
+}
+
+@keyframes subir{
+0%{transform:translateY(0);}
+100%{transform:translateY(-100vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sunflower">🌻</div>
+
+<h1>Karina</h1>
+
+<p>
+Desde que vuceh apareceu na minha vida,<br>
+tudo ficou mais bonito.<br><br>
+
+Mesmo quando o mundo fica difícil,<br>
+vuceh ainda é o meu girassol...<br><br>
+
+eu tih amuh muituh 💛
+</p>
+
+</div>
+
+<script>
+
+function criarCoracao(){
+let cora=document.createElement("div")
+cora.classList.add("cora")
+cora.innerHTML="💛"
+cora.style.left=Math.random()*100+"vw"
+cora.style.fontSize=(10+Math.random()*20)+"px"
+document.body.appendChild(cora)
+
+setTimeout(()=>{
+cora.remove()
+},6000)
+}
+
+setInterval(criarCoracao,300)
+
+</script>
+
+</body>
+</html>
